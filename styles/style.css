@@ -1,6 +1,4 @@
 .page {
-  min-inline-size: 320px;
-  min-block-size: 100dvb;
   padding-block: 100px;
   color: var(--accent-color);
   font-family: var(--main-font, sans-serif);
@@ -8,12 +6,14 @@
   background-image: var(--body-pattern);
   background-size: cover;
   background-attachment: fixed;
+  min-inline-size: 320px;
+  min-block-size: 100dvb;
   font-variation-settings: 'wght' var(--main-card-font-weight, 400);
 }
 
 .page__section {
-  inline-size: var(--page-section-size);
   margin-inline: auto;
+  inline-size: var(--page-section-size);
 }
 
 .header {
@@ -38,8 +38,8 @@
 }
 
 .header__title {
-  font-size: var(--title-font-size, 0.8vw);
   font-family: var(--accent-font);
+  font-size: var(--title-font-size, 0.8vw);
   text-align: center;
   text-transform: uppercase;
 }
@@ -118,8 +118,8 @@
 }
 
 .card__description {
-  line-height: 21px;
   padding: 25px;
+  line-height: 21px;
 }
 
 .card__description p:not(:last-of-type) {
@@ -135,11 +135,11 @@
 }
 
 .card__icon-button {
-  max-block-size: 38px;
   border: 2px solid transparent;
   padding: 0;
   background-color: transparent;
   transition: border-color 0.3s ease;
+  max-block-size: 38px;
 }
 
 .card__icon-button:focus {
@@ -192,8 +192,8 @@
 
 .button_type_save {
   display: flex;
-  align-items: center;
   justify-content: center;
+  align-items: center;
   gap: 8px;
   margin-inline: auto;
   margin-block-start: 50px;
@@ -203,9 +203,9 @@
 .button__icon {
   position: relative;
   z-index: 1;
+  color: var(--bg-color, #fff);
   inline-size: 28px;
   block-size: 28px;
-  color: #000;
   mix-blend-mode: difference;
 }
 
@@ -229,17 +229,17 @@
 
 .popup__icon {
   flex-shrink: 0;
+  color: var(--accent-color);
   inline-size: 39px;
   block-size: 39px;
-  color: var(--accent-color);
   mix-blend-mode: difference;
 }
 
 .popup__text {
-  line-height: 1.5;
-  text-transform: uppercase;
   font-family: var(--accent-font, fantasy);
   font-size: 14px;
+  line-height: 1.5;
+  text-transform: uppercase;
 }
 
 .popup__controller {
@@ -247,10 +247,10 @@
 }
 
 .popup__close-button {
-  inline-size: 100%;
   padding-block: 10px;
   font-size: inherit;
   text-transform: uppercase;
+  inline-size: 100%;
 }
 
 .popup[open]::backdrop {
@@ -267,7 +267,7 @@
   }
 
   .popup {
-    inline-size: 100%;
     padding: 30px 40px;
+    inline-size: 100%;
   }
 }
